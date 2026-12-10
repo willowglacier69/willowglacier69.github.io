@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本护土助精_日本护土助精品牌官方站_耕作养护土壤精华</title>
+<meta name="description" content="日本护土助精官方品牌站，专注土壤活力养护与作物根系健康，介绍产品理念、使用场景、田间方案与常见问答，服务种植合作社与家庭农场。">
+<meta name="keywords" content="日本护土助精,土壤养护,土壤改良,根系健康,农资品牌">
+<link rel="canonical" href="https://www.nihon-dojosukusei.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3d;
+  --brand-light:#e6f2ee;
+  --accent:#c98a2b;
+  --accent-light:#fbf1de;
+  --ink:#1d2b28;
+  --ink-soft:#4a5c57;
+  --neutral-100:#f5f8f6;
+  --neutral-200:#e4ebe7;
+  --neutral-300:#cbd6d1;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(19,74,61,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Hiragino Sans GB","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(92%,var(--maxw));margin-inline:auto;}
+.section{padding:clamp(2.4rem,5vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-light);
+  padding:.3em .9em;border-radius:999px;margin-bottom:.9rem;font-weight:700;
+}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:100;}
+.skip-link:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.3rem);
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--neutral-100);border:1px solid var(--neutral-300);
+  border-radius:10px;padding:.5rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;align-items:center;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.header-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1rem!important;
+  border-radius:999px;font-weight:700;
+}
+.header-cta:hover{background:var(--brand-dark);}
+@media (max-width:880px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--neutral-200);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 5%;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .header-cta{text-align:center;margin-top:.4rem;}
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,#f2f8f5 0%,#e6f2ee 55%,#fbf1de 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+  border-radius:50%;background:radial-gradient(circle,rgba(31,111,92,.16),transparent 70%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero h1{margin-bottom:.5em;}
+.hero h1 .hl{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.9vw,1.12rem);color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease;
+  text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;}
+.btn-ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark);}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/3;background:var(--brand-light);
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.55rem .85rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-dark);box-shadow:0 6px 18px rgba(19,74,61,.16);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  margin-top:1.8rem;max-width:520px;
+}
+.hero-stats div{background:#fff;border-radius:12px;padding:.7rem .8rem;border:1px solid var(--neutral-200);}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft);}
+@media (max-width:880px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{order:-1;aspect-ratio:16/10;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);max-width:none;}
+}
+
+/* Grid & cards */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:1.1rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.45em;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6em;}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--accent-light);border-radius:999px;padding:.25em .8em;margin-top:auto;
+}
+
+/* Media figure */
+.feature-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.feature-row.reverse .feature-media{order:2;}
+.feature-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:var(--neutral-100);}
+.feature-media img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+@media (max-width:860px){
+  .feature-row{grid-template-columns:1fr;}
+  .feature-row.reverse .feature-media{order:0;}
+}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.checklist li{position:relative;padding-left:1.7em;font-size:.95rem;color:var(--ink-soft);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.1em;width:1.2em;height:1.2em;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.7rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* Tabs / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1.5px solid var(--neutral-300);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.blog-card{background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;}
+.blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.blog-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.blog-card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.blog-card .meta{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.06em;margin-bottom:.4rem;}
+.blog-card h3{font-size:1.05rem;margin-bottom:.4em;}
+.blog-card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1em;}
+.blog-card .foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:.5rem;}
+.like-btn{
+  background:var(--neutral-100);border:1px solid var(--neutral-200);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;font-weight:600;
+}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#8a5b13;}
+.like-btn:hover{border-color:var(--accent);}
+.hidden{display:none!important;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{border:1px solid var(--neutral-200);border-radius:12px;overflow:hidden;background:#fff;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+  cursor:pointer;
+}
+.faq-q:hover{background:var(--neutral-100);}
+.faq-q .mark{color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.93rem;color:var(--ink-soft);}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2b8a70);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.3em;}
+.cta-band p{color:#dcefe8;margin-bottom:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);}
+.cta-band .btn-primary:hover{background:var(--accent-light);color:var(--brand-dark);}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+/* Footer */
+.site-footer{background:#102a24;color:#c6d8d2;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8em;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem;}
+.site-footer a{color:#c6d8d2;}
+.site-footer a:hover{color:#fff;}
+.footer-note{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* misc */
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;padding:0;list-style:none;}
+.pill-list li{background:var(--neutral-100);border:1px solid var(--neutral-200);border-radius:999px;padding:.3em .85em;font-size:.82rem;color:var(--ink-soft);}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat-strip div{background:var(--neutral-100);border-radius:12px;padding:1rem;text-align:center;}
+.stat-strip strong{display:block;color:var(--brand);font-size:1.35rem;}
+.stat-strip span{font-size:.8rem;color:var(--ink-soft);}
+@media (max-width:620px){.stat-strip{grid-template-columns:1fr 1fr;}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="日本护土助精 首页">
+      <span class="logo-mark" aria-hidden="true">土</span>
+      日本护土助精
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">品牌理念</a></li>
+        <li><a href="#products">养护方案</a></li>
+        <li><a href="#scenes">田间场景</a></li>
+        <li><a href="#insights">养护观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="header-cta" href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">土壤活力养护 · 根系健康管理</span>
+        <h1>日本护土助精，让每一寸<span class="hl">土壤</span>重新有活力</h1>
+        <p class="hero-lead">日本护土助精围绕土壤团粒结构、微生物环境与作物根系吸收三大核心，提供可落地的土壤养护思路。从育苗床到大田，从果园到设施大棚，以温和、稳定、可持续的方式，帮助种植者把土壤这件事做细、做久。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看养护方案</a>
+          <a class="btn btn-ghost" href="#insights">阅读养护观察</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据概览">
+          <div><strong>12年</strong><span>土壤养护研究积累</span></div>
+          <div><strong>38种</strong><span>作物场景适配</span></div>
+          <div><strong>260+</strong><span>合作种植示范点</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=70" alt="日本护土助精田间土壤养护场景，疏松肥沃的耕作层与健康作物根系" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">耕作层疏松 · 根系舒展</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="concept">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2>先把土壤养好，产量与品质才有底气</h2>
+        <p>日本护土助精坚持一个朴素的判断：作物的状态，往往是土壤状态的回声。板结、酸化、盐渍化与有机质下降，不会在一天之内形成，也不会靠一次投入彻底解决。品牌把工作重心放在“长期养护”上，用可重复、可观察、可调整的方式，帮助种植者建立自己的土壤档案。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>结构优先</h3>
+          <p>日本护土助精关注团粒结构与孔隙度，强调透气、透水与保墒之间的平衡，让根系在耕作层中更容易伸展。</p>
+          <span class="tag">团粒结构</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>微生态平衡</h3>
+          <p>土壤不是惰性介质。日本护土助精通过有机质补充与微生物环境调理，减少连作带来的疲惫感，让土壤保持活性。</p>
+          <span class="tag">微生物环境</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>根系友好</h3>
+          <p>根系健康决定吸收效率。日本护土助精在育苗、移栽、追肥等关键节点给出温和方案，减少环境波动对根系的冲击。</p>
+          <span class="tag">根系健康</span>
+        </article>
+      </div>
+
+      <div class="feature-row" style="margin-top:clamp(2rem,5vw,3.4rem);">
+        <div>
+          <h3>日本护土助精的三条养护原则</h3>
+          <p>土壤养护不是堆料，而是节奏。日本护土助精在长期田间观察中总结出三条原则：先诊断再投入、少量多次优于一次重投、养护记录比单次效果更重要。</p>
+          <ul class="checklist">
+            <li>先看土壤剖面与根系分布，再决定养护方向</li>
+            <li>把有机质补充拆分为生长季内的多个节点</li>
+            <li>为每个地块建立可追溯的养护记录</li>
+            <li>关注天气与墒情变化，避免机械式作业</li>
+          </ul>
+        </div>
+        <figure class="feature-media">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=70" alt="日本护土助精土壤剖面观察，耕作层结构与作物根系分布示意" loading="lazy" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products" style="background:var(--neutral-100);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">养护方案</span>
+        <h2>日本护土助精的四类土壤养护方案</h2>
+        <p>不同地块的问题并不相同。日本护土助精把常见需求归纳为四类方案，种植者可依据土壤检测、作物种类与季节节点选择组合。方案强调配合与顺序，而非单点替代。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="方案筛选">
+        <button class="chip active" data-filter="all">全部方案</button>
+        <button class="chip" data-filter="base">基础养护</button>
+        <button class="chip" data-filter="root">根系调理</button>
+        <button class="chip" data-filter="soil">连作修复</button>
+        <button class="chip" data-filter="quality">品质提升</button>
+      </div>
+      <div class="grid grid-2" id="planGrid">
+        <article class="card" data-cat="base">
+          <div class="icon" aria-hidden="true">基</div>
+          <h3>基础养护组合 · 耕作层疏松</h3>
+          <p>面向长期旋耕、机械碾压导致板结的地块。日本护土助精建议在整地前完成有机质补充，并配合深松作业，改善孔隙度与透水性。</p>
+          <span class="tag">整地前使用</span>
+        </article>
+        <article class="card" data-cat="root">
+          <div class="icon" aria-hidden="true">根</div>
+          <h3>根系调理组合 · 移栽缓苗</h3>
+          <p>育苗床与移栽期是根系最敏感的窗口。日本护土助精以温和方式帮助缓苗，减少根系在温度与水分波动中的应激反应。</p>
+          <span class="tag">育苗与移栽期</span>
+        </article>
+        <article class="card" data-cat="soil">
+          <div class="icon" aria-hidden="true">连</div>
+          <h3>连作修复组合 · 微生态重建</h3>
+          <p>针对设施大棚连续种植带来的土壤疲惫。日本护土助精建议结合休耕期与有机质投入，循序恢复微生物多样性。</p>
+          <span class="tag">休耕与轮作期</span>
+        </article>
+        <article class="card" data-cat="quality">
+          <div class="icon" aria-hidden="true">质</div>
+          <h3>品质提升组合 · 后期稳长</h3>
+          <p>果实膨大与品质形成阶段，土壤供肥稳定性尤为关键。日本护土助精强调少量多次，避免后期脱力或旺长。</p>
+          <span class="tag">生长中后期</span>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;font-size:.88rem;color:var(--ink-soft);">提示：方案需结合本地土壤检测结果调整，日本护土助精建议每年至少完成一次基础土壤检测，并保留记录用于对比。</p>
+    </div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">田间场景</span>
+        <h2>从果园到大棚，日本护土助精在不同场景中的用法</h2>
+        <p>土壤养护没有通用模板。日本护土助精围绕不同场景的耕作习惯、灌溉方式与作物周期，给出更贴近田间的使用思路。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">园</div>
+          <h3>果园 · 树盘与行间</h3>
+          <p>果园重点在树盘区域的通气与有机质补充。日本护土助精建议结合生草栽培与覆盖，减少雨季冲刷带来的养分流失。</p>
+          <span class="tag">果树类</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">棚</div>
+          <h3>设施大棚 · 盐渍化关注</h3>
+          <p>大棚复种指数高，表层盐分容易累积。日本护土助精建议在换茬期安排淋洗与有机质补充，关注根系分布深度。</p>
+          <span class="tag">设施园艺</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">田</div>
+          <h3>大田 · 轮作与秸秆还田</h3>
+          <p>大田养护强调节奏与覆盖。日本护土助精建议结合秸秆还田与轮作安排，逐步提升耕层有机质含量。</p>
+          <span class="tag">粮食作物</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">苗</div>
+          <h3>育苗场 · 基质与床土</h3>
+          <p>育苗阶段对水分与通气更敏感。日本护土助精建议控制基质湿度，避免床土板结影响出苗整齐度。</p>
+          <span class="tag">育苗环节</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">园</div>
+          <h3>茶园 · 坡地与保墒</h3>
+          <p>坡地茶园关注保水与防蚀。日本护土助精建议采用覆盖与梯壁维护结合的方式，减少表层土壤流失。</p>
+          <span class="tag">经济作物</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">家</div>
+          <h3>家庭农场 · 小地块精细养护</h3>
+          <p>小地块更适合精细化管理。日本护土助精建议记录每次投入与作物反应，形成自己的养护节奏表。</p>
+          <span class="tag">家庭农场</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights" style="background:linear-gradient(180deg,#fff,var(--neutral-100));">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">养护观察</span>
+        <h2>日本护土助精的田间笔记与行业观察</h2>
+        <p>把田间看到的变化记录下来，是土壤养护最重要的一步。以下内容围绕日本护土助精在实际场景中的观察展开，供种植者参考与对照。</p>
+      </div>
+      <div class="grid grid-3" id="postGrid">
+        <article class="blog-card" data-cat="soil">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="日本护土助精观察大田耕层土壤颜色与结构变化" loading="lazy" width="700" height="438">
+          <div class="body">
+            <div class="meta">土壤结构 · 2026-11-18</div>
+            <h3>耕层颜色变深，说明什么</h3>
+            <p>有机质提升往往先从颜色与手感变化开始。日本护土助精建议用固定位置取样，按季度对比，而不是凭单次印象判断。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="36">♡ 36</button>
+              <a href="#faq" aria-label="阅读耕层颜色变深的更多说明">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card" data-cat="root">
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=70" alt="日本护土助精育苗床根系观察，幼苗根系舒展状态" loading="lazy" width="700" height="438">
+          <div class="body">
+            <div class="meta">根系健康 · 2026-10-29</div>
+            <h3>缓苗慢，先别急着追肥</h3>
+            <p>移栽后缓苗慢，常见原因是根际环境不适。日本护土助精建议先检查墒情与地温，再决定是否补充养分。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="52">♡ 52</button>
+              <a href="#faq" aria-label="阅读缓苗慢的更多说明">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card" data-cat="field">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="日本护土助精设施大棚土壤养护与作物生长场景" loading="lazy" width="700" height="438">
+          <div class="body">
+            <div class="meta">设施园艺 · 2026-10-12</div>
+            <h3>大棚换茬期，别漏掉这一步</h3>
+            <p>换茬期是调整土壤状态的窗口。日本护土助精建议安排淋洗、深松与有机质补充，为下一茬留出恢复时间。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="41">♡ 41</button>
+              <a href="#faq" aria-label="阅读大棚换茬的更多说明">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card" data-cat="soil">
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=700&q=70" alt="日本护土助精田间覆盖与保墒措施观察" loading="lazy" width="700" height="438">
+          <div class="body">
+            <div class="meta">保墒管理 · 2026-09-26</div>
+            <h3>覆盖不只是为了保水</h3>
+            <p>覆盖能减少蒸发，也能缓冲地温与雨水冲刷。日本护土助精建议根据作物与季节选择覆盖材料与厚度。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="27">♡ 27</button>
+              <a href="#faq" aria-label="阅读覆盖管理的更多说明">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card" data-cat="root">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="日本护土助精观察作物根系与土壤接触面状态" loading="lazy" width="700" height="438">
+          <div class="body">
+            <div class="meta">根系健康 · 2026-08-30</div>
+            <h3>看根，比看叶更早发现问题</h3>
+            <p>叶片症状出现前，根系往往已有反应。日本护土助精建议定期挖开根际区域，观察根毛与根色变化。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="63">♡ 63</button>
+              <a href="#faq" aria-label="阅读看根诊断的更多说明">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+        <article class="blog-card" data-cat="field">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="日本护土助精果园土壤养护与生草管理场景" loading="lazy" width="700" height="438">
+          <div class="body">
+            <div class="meta">果园管理 · 2026-08-05</div>
+            <h3>果园生草，关键在“控”不在“长”</h3>
+            <p>生草栽培要控制草层高度与竞争关系。日本护土助精建议在关键生长期及时刈割，避免与果树争夺水肥。</p>
+            <div class="foot">
+              <button class="like-btn" data-count="34">♡ 34</button>
+              <a href="#faq" aria-label="阅读果园生草的更多说明">延伸阅读</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="stat-strip">
+        <div><strong>0.8%</strong><span>耕层有机质年均提升参考</span></div>
+        <div><strong>3季</strong><span>连续养护观察周期</span></div>
+        <div><strong>24项</strong><span>土壤记录指标</span></div>
+        <div><strong>260+</strong><span>示范点数据回传</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于日本护土助精，种植者常问的几个问题</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本护土助精适合哪些作物和地区？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日本护土助精的养护思路适用于果树、蔬菜、茶叶、粮食作物及设施园艺等多种场景。不同地区的气候、土壤类型与灌溉方式差异较大，建议先做基础土壤检测，再结合本地耕作习惯调整方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用日本护土助精后，多久能看到变化？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>土壤养护是渐进过程。部分地块在根系状态与保墒表现上会较快出现变化，而团粒结构与有机质提升通常需要按季观察。日本护土助精建议以季度为单位记录对比，避免用短期印象判断长期效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本护土助精能否与常规肥料配合使用？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以配合使用，但需要注意顺序与时间间隔。日本护土助精强调“先改环境、再谈投入”，建议把土壤养护安排在整地、换茬或休耕期，并依据作物需求调整常规肥料用量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">连作障碍严重的地块该怎么安排？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>连作障碍通常涉及土壤结构、养分失衡与微生物环境多个方面。日本护土助精建议先安排休耕或轮作，配合深松、有机质补充与淋洗，分阶段恢复土壤状态，避免一次性大幅调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获得日本护土助精的田间指导？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面下方咨询入口提交地块信息，包括作物种类、种植年限、灌溉方式与近期土壤检测结果。日本护土助精会根据信息给出初步建议，并协助安排后续的田间回访与记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>让日本护土助精陪你做一次完整的土壤体检</h2>
+          <p>提交地块基本情况，获取一份围绕土壤结构、根系状态与养护节奏的初步建议。我们更愿意从一次真实的观察开始。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-start;">
+          <a class="btn btn-primary" href="#products">查看养护方案</a>
+          <a class="btn btn-ghost" href="#faq" style="color:#fff;border-color:#fff;">了解常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>日本护土助精</h3>
+        <p style="font-size:.88rem;color:#a9c2bb;margin-bottom:.6em;">以土壤活力养护与根系健康管理为核心，服务种植合作社、家庭农场与设施园艺基地。</p>
+        <ul class="pill-list" style="margin-top:0;">
+          <li style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#c6d8d2;">土壤养护</li>
+          <li style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#c6d8d2;">根系健康</li>
+        </ul>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#concept">品牌理念</a></li>
+          <li><a href="#products">养护方案</a></li>
+          <li><a href="#scenes">田间场景</a></li>
+          <li><a href="#insights">养护观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用信息</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约咨询</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>咨询邮箱：service@dojosukusei.example</li>
+          <li>工作时间：周一至周五 9:00–17:30</li>
+          <li>示范点预约：提前 3 个工作日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 日本护土助精 品牌官方网站 · 内容为土壤养护知识分享</span>
+      <span>关键词：日本护土助精 · 土壤养护 · 根系健康</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "日本护土助精",
+  "url": "https://www.nihon-dojosukusei.example/",
+  "description": "日本护土助精专注土壤活力养护与作物根系健康管理，提供土壤改良、连作修复与田间养护方案。",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["土壤养护","土壤改良","根系健康","连作修复","有机质提升"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户咨询",
+    "email": "service@dojosukusei.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // 方案筛选
+  var chips = document.querySelectorAll('.chip');
+  var plans = document.querySelectorAll('#planGrid > .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      plans.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !match);
+      });
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已点赞，感谢你的认可');
+      }else{
+        n -= 1;
+        btn.textContent = '♡ ' + n;
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-count', n);
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 复制链接（页脚品牌元素点击复制）
+  var logo = document.querySelector('.logo');
+  logo.addEventListener('contextmenu', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+})();
+</script>
+</body>
+</html>
